@@ -6,6 +6,7 @@ Currently learning
 -  C++ programming
 -  Software development fundamentals
 -  Git and Github
+  
 Projects
 -  Frontline: 2D side-scrolling game developed with C++ and Raylib.
 -  Unreal Engine Project:** 2D character gameplay integrated into a 3D environment using Unreal Engine 5.
